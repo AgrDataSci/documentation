@@ -100,7 +100,7 @@ Open an [issue](https://github.com/AgrDataSci/documentation/issues) for correcti
 
 1. Update `metadata/project-metadata.xlsx` (version, date, authors, funders).
 2. Run `Rscript metadata/helper-01-parse-metadata-as-cff.R` and `Rscript metadata/helper-02-parse-metadata-as-json.R` from the repository root.
-3. Publish a GitHub release tagged with the same version. Zenodo archives it under the concept DOI and reads `.zenodo.json` for its metadata.
+3. Publish a GitHub release tagged with the same version, for example `v5.0.0`. Zenodo archives it under the concept DOI and reads `.zenodo.json` for its metadata.
 
 ## Cite
 
@@ -134,7 +134,7 @@ Cite the version you used. The concept DOI below always resolves to the latest v
 
 The text of this book is licensed under the [Creative Commons Attribution 4.0 International license](LICENSE) (CC BY 4.0). You may share and adapt it for any purpose, provided you give appropriate credit. The rights holder is the International Plant Genetic Resources Institute (IPGRI), the legal entity of Bioversity International.
 
-Versions 1 and 1.1 were released under CC BY-SA 4.0 and keep that license. Material reproduced from other publications keeps its original license.
+Versions released before 5.0.0 are under CC BY-SA 4.0 and keep that license. Material reproduced from other publications keeps its original license.
 
 ## Acknowledgements
 

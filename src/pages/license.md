@@ -11,7 +11,7 @@ You may copy, share, translate and adapt the book for any purpose, including com
 
 The rights holder is the International Plant Genetic Resources Institute (IPGRI), the legal entity of Bioversity International.
 
-Versions 1 and 1.1 were released under CC BY-SA 4.0 and keep that license. Material reproduced from other publications keeps its original license.
+Versions released before 5.0.0 are under CC BY-SA 4.0 and keep that license. Material reproduced from other publications keeps its original license.
 
 ## How to cite
 

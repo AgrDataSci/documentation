@@ -2,7 +2,7 @@
   "title": "Product testing with users in agriculture and food: Decentralized on-farm evaluation, breeding product validation, consumer testing and other applications using the tricot approach",
   "upload_type": "publication",
   "publication_type": "book",
-  "version": "v1.2",
+  "version": "5.0.0",
   "description": "<p>Product testing with users in agriculture and food is an open online book on the tricot approach. tricot (triadic comparison of technology options) is a participatory, decentralized method in which each participant tests three randomly assigned options in their own use context, such as a farm, a kitchen or a market. Many small comparisons, combined with site-specific data, give robust evidence for breeding, variety release and agricultural innovation. The book follows the ten steps of a tricot project, from planning and experimental design to recruitment, distribution, observation, data management, analysis, feedback and evaluation, with case studies, frequently asked questions and resources. It is written for breeders, researchers, extension staff and product development teams in national programmes, CGIAR centres, universities, NGOs and companies. Read it online at https://learn.climmob.net<\/p>",
   "creators": [
     {
@@ -116,7 +116,7 @@
   "keywords": ["tricot", "citizen science", "on-farm testing", "participatory research", "plant breeding", "product testing", "agriculture", "digital innovation", "partnerships for the goals"],
   "imprint_publisher": "Bioversity International",
   "imprint_place": "Montpellier, France",
-  "notes": "Funded by Gates Foundation (1000FARMS, INV-031561); Gates Foundation (AVISA, INV-009649); Norwegian Agency for Development Cooperation (Biodiversity for Opportunities, Livelihoods and Development (BOLD WP7), CONT-1522).",
+  "notes": "Funded by Gates Foundation (1000FARMS, INV-031561); Norwegian Agency for Development Cooperation (Biodiversity for Opportunities, Livelihoods and Development (BOLD WP7), CONT-1522).",
   "communities": [
     {
       "identifier": "cropontologycop"
