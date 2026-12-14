@@ -39,9 +39,12 @@ creators = lapply(seq_len(nrow(authors)), function(i) {
   creator
 })
 
-# --- 3. Funding note
+# --- 3. Funding note (the acknowledgements text wins when the sheet has it)
 funding = paste0(funders$funder_name, " (", funders$grant_title, ", ", funders$grant_number, ")")
 notes = paste0("Funded by ", paste(funding, collapse = "; "), ".")
+if (!is.null(meta$acknowledgements) && !is.na(meta$acknowledgements)) {
+  notes = meta$acknowledgements
+}
 
 # --- 4. Assemble
 description = gsub(" ", " ", meta$description)

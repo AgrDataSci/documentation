@@ -138,4 +138,4 @@ Versions released before 5.0.0 are under CC BY-SA 4.0 and keep that license. Mat
 
 ## Acknowledgements
 
-This publication was produced as part of the 1000FARMS project (INV-031561) funded by the Gates Foundation, and as part of the project "Building Opportunities for Lesser-known Diversity in Edible Resources" BOLD WP7 (Crop Trust Ref. CONT-1522; CONT-1536) funded by the Norwegian Agency for Development Cooperation (Norad) through the Global Crop Diversity Trust. The views expressed are those of the authors and do not necessarily reflect the views of the funders.
+This publication was produced as part of the 1000FARMS project (INV-031561) funded by the Gates Foundation, and supported by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project (CONT-1522 and CONT-1536). The views expressed are those of the authors and do not necessarily reflect the views of the funders.
