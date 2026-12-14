@@ -11,6 +11,8 @@ authors = read_excel(file, sheet = "authors")
 authors = authors[!is.na(authors$family_name), ]
 funders = read_excel(file, sheet = "funders")
 communities = read_excel(file, sheet = "communities")
+funders = funders[!is.na(funders$funder_name), ]
+communities = communities[!is.na(communities$community_id), ]
 
 meta = setNames(as.list(metadata$value), metadata$key)
 
