@@ -8,7 +8,6 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import 'dotenv/config';
 import rehypeCitation from 'rehype-citation';
 import remarkGfm from 'remark-gfm';
-import remarkIgnoreCitationsInCode from './remark-ignore-citations-in-code.mjs';
 
 
 
@@ -54,7 +53,7 @@ const config = {
           versions: {
             current: { label: 'current', path: '' },
           },
-          remarkPlugins: [remarkIgnoreCitationsInCode, remarkGfm],
+          remarkPlugins: [remarkGfm],
           rehypePlugins: [
             [
               rehypeCitation,
