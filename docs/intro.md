@@ -26,16 +26,22 @@ Chase, R., de Sousa, K., Laporte, M.-A., Acuña, S., Angudubo, S., Benavente, G.
 ```bibtex
 @book{Chase2026,
   doi = {10.5281/zenodo.20042955},
-  url = {https://zenodo.org/doi/10.5281/zenodo.20042955},
+  url = {https://doi.org/10.5281/zenodo.20042955},
   author = {Chase,  Rachel and {de Sousa},  Kau\^e and Laporte,  Marie-Angélique and Acuña,  Sofia and Angudubo,  Stephen and Benavente,  Grecia and Cairns,  Jill and Clements,  Lily and Cremaschi,  Almendra and Dorado-Betancourt,  Hugo and Gandhi,  Harish and Londoño,  Juan Manuel and Madriz,  Brandon and Manrow-Villalobos,  Marilyn and Mbugua Gitonga,  Agnes and Muller,  Anna and Steinke,  Jonathan and Stern,  Roger and Teeken,  Béla and {van Heerwaarden},  Joost and Zaman-Allah,  Mainassara and {van Etten},  Jacob},
   keywords = {digital innovation,  agriculture,  partnerships for the goals,  participatory research,  citizen science},
   title = {Product testing with users in agriculture and food: Decentralized on-farm evaluation,  breeding product validation,  consumer testing and other applications using the tricot approach},
   publisher = {Bioversity International},
   address = {Montpellier, France},
   year = {2026},
-  copyright = {Creative Commons Attribution Share Alike 4.0 International}
+  copyright = {Creative Commons Attribution 4.0 International}
 }
 ```
+
+This DOI always resolves to the latest version. To cite one version exactly, use its own DOI on [Zenodo](https://doi.org/10.5281/zenodo.20042955).
+
+## License
+
+This book is licensed under [CC BY 4.0](/license). You may share and adapt it for any purpose, provided you give appropriate credit.
 
 ## Acknowledgements
 
