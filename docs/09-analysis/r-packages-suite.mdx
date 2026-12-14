@@ -10,7 +10,7 @@ This section is intended for users who want to work directly with tricot data in
 
 The following set of R packages has been developed to support different steps of the tricot data workflow, from data access to advanced statistical modelling. 
 
-**climMobTools:** Provides an API client to download and manage data directly from the ClimMob platform, making it easier to build reproducible analysis pipelines. https://cran.r-project.org/package=ClimMobTools
+**ClimMobTools:** Provides an API client to download and manage data directly from the ClimMob platform, making it easier to build reproducible analysis pipelines. https://cran.r-project.org/package=ClimMobTools
 
 **gosset:** Offers methods for analysing experimental agricultural data, including tools particularly suited for tricot-style ranking data. It supports data preparation, model fitting, trait prioritization, data synthesis, and visualization. https://cran.r-project.org/package=gosset
 
@@ -27,4 +27,14 @@ Two introductory case studies are especially recommended.
 [Practical example with gari/eba consumer testing](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)
 
 These examples illustrate how tricot data can be analysed in R to connect farmer evaluations, agronomic performance, and breeding decisions within a fully reproducible workflow.
+
+## Curated workflows
+
+The [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) repository goes further. It holds the team's analytical approaches as curated use cases, each with a decision record on the method and its limits, including how trial data link with climate, soil and other environmental data. The R scripts are the source of truth, and each use case carries a Python translation checked against the R results.
+
+## Working in Python
+
+Python ports of the R packages serve readers and AI assistants that cannot run R. [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) and [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools) each mirror their R package function by function and are tested against values computed in R. They install with pip from GitHub.
+
+Both resources are part of [maniva](https://github.com/AgrDataSci/maniva), an open commons for agricultural research.
 
