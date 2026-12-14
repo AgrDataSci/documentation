@@ -76,4 +76,6 @@ zenodo = list(
   )
 )
 
-write(toJSON(zenodo, pretty = TRUE, auto_unbox = TRUE), ".zenodo.json")
+# write as UTF-8 bytes, so accented names survive whatever the system locale
+json = enc2utf8(as.character(toJSON(zenodo, pretty = TRUE, auto_unbox = TRUE)))
+writeLines(json, ".zenodo.json", useBytes = TRUE)
