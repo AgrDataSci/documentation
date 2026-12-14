@@ -29,7 +29,7 @@ The evidence, protocols, data and analysis behind this book are also open in [ma
 
 1. Copy this link.
    ```text
-   https://github.com/AgrDataSci/maniva
+   https://github.com/AgrDataSci/documentation
    ```
 2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "How many farmers do I need for a tricot trial with twelve bean varieties?"
