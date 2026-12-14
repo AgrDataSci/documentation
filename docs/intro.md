@@ -26,17 +26,23 @@ Chase, R., de Sousa, K., Laporte, M.-A., Acuña, S., Angudubo, S., Benavente, G.
 ```bibtex
 @book{Chase2026,
   doi = {10.5281/zenodo.20042955},
-  url = {https://zenodo.org/doi/10.5281/zenodo.20042955},
-  author = {Chase,  Rachel and {de Sousa},  Kau\^e and Laporte,  Marie-Angélique and Acuña,  Sofia and Angudubo,  Stephen and Benavente,  Grecia and Cairns,  Jill and Clements,  Lily and Cremaschi,  Almendra and Dorado-Betancourt,  Hugo and Gandhi,  Harish and Londoño,  Juan Manuel and Madriz,  Brandon and Manrow-Villalobos,  Marilyn and Mbugua Gitonga,  Agnes and Muller,  Anna and Steinke,  Jonathan and Stern,  Roger and Teeken,  Béla and {van Heerwaarden},  Joost and Zaman-Allah,  Mainassara and {van Etten},  Jacob},
-  keywords = {digital innovation,  agriculture,  partnerships for the goals,  participatory research,  citizen science},
-  title = {Product testing with users in agriculture and food: Decentralized on-farm evaluation,  breeding product validation,  consumer testing and other applications using the tricot approach},
+  url = {https://doi.org/10.5281/zenodo.20042955},
+  author = {Chase, Rachel and {de Sousa}, Kau\^e and Laporte, Marie-Angélique and Acuña, Sofia and Angudubo, Stephen and Benavente, Grecia and Cairns, Jill and Clements, Lily and Cremaschi, Almendra and Dorado-Betancourt, Hugo and Gandhi, Harish and Londoño, Juan Manuel and Madriz, Brandon and Manrow-Villalobos, Marilyn and Mbugua Gitonga, Agnes and Muller, Anna and Steinke, Jonathan and Stern, Roger and Teeken, Béla and {van Heerwaarden}, Joost and Zaman-Allah, Mainassara and {van Etten}, Jacob},
+  keywords = {tricot, citizen science, on-farm testing, participatory research, plant breeding, product testing},
+  title = {Product testing with users in agriculture and food: Decentralized on-farm evaluation, breeding product validation, consumer testing and other applications using the tricot approach},
   publisher = {Bioversity International},
   address = {Montpellier, France},
   year = {2026},
-  copyright = {Creative Commons Attribution Share Alike 4.0 International}
+  copyright = {Creative Commons Attribution 4.0 International}
 }
 ```
 
+This DOI always resolves to the latest version. To cite one version exactly, use its own DOI on [Zenodo](https://doi.org/10.5281/zenodo.20042955).
+
+## License
+
+This book is licensed under [CC BY 4.0](/license). You may share and adapt it for any purpose, provided you give appropriate credit.
+
 ## Acknowledgements
 
-This publication was produced as part of the 1000FARMS project (INV-031561) funded by the Gates Foundation, and as part of the project "Building Opportunities for Lesser-known Diversity in Edible Resources" BOLD WP7 (Crop Trust Ref: CONT-1522; CONT-1536) funded by the Norwegian Agency for Development Cooperation (Norad) through The Global Crop Diversity Trust. The views expressed are those of the authors and do not necessarily reflect the views of the Foundation. We also thank everyone who contributed their time and content to this publication.
+This publication was produced as part of the 1000FARMS project (INV-031561) funded by the Gates Foundation, and supported by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project (CONT-1522 and CONT-1536). The views expressed are those of the authors and do not necessarily reflect the views of the Foundation. We also thank everyone who contributed their time and content to this publication.

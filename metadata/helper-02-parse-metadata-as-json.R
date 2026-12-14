@@ -1,134 +1,79 @@
-# Load required package
+# Build .zenodo.json from metadata/project-metadata.xlsx
+# Zenodo's GitHub integration reads this file when a GitHub release is published.
+# It uses the Zenodo deposit format (upload_type, creators, license), not DataCite.
+# Run from the repository root with Rscript metadata/helper-02-parse-metadata-as-json.R
 library("readxl")
 library("jsonlite")
 
-# Read metadata and authors from Excel
 file = "metadata/project-metadata.xlsx"
 metadata = read_excel(file, sheet = "metadata")
-
 authors = read_excel(file, sheet = "authors")
-
-# Convert metadata to named list
-meta_list = setNames(as.list(metadata$value), metadata$key)
-
+authors = authors[!is.na(authors$family_name), ]
 funders = read_excel(file, sheet = "funders")
 communities = read_excel(file, sheet = "communities")
-dates = NULL
+funders = funders[!is.na(funders$funder_name), ]
+communities = communities[!is.na(communities$community_id), ]
 
+meta = setNames(as.list(metadata$value), metadata$key)
 
-# Check required fields in metadata
-required_fields = c("title", "version", "publication_date", "publisher", "description", "language", "resource_type", "license")
-missing_fields = setdiff(required_fields, metadata$key)
-if (length(missing_fields) > 0) {
-  cat("Missing required metadata fields:", paste(missing_fields, collapse = ", "), "\n")
-} else {
-  cat("All required metadata fields are present.\n")
+# --- 1. Checks
+required = c("title", "version", "publisher", "description", "language",
+             "resource_type", "license", "concept_doi", "url", "github_repo")
+missing = setdiff(required, metadata$key)
+if (length(missing) > 0) {
+  stop("Missing metadata fields: ", paste(missing, collapse = ", "))
 }
 
-# Check ORCID format
-if ("orcid" %in% names(authors)) {
-  orcid_invalid = authors[!is.na(authors$orcid) & !grepl("^\\d{4}-\\d{4}-\\d{4}-\\d{4}$", authors$orcid), ]
-  if (nrow(orcid_invalid) > 0) {
-    cat("Warning: Some ORCIDs are invalid. They will be omitted from JSON:\n")
-    print(orcid_invalid[, c("given_name", "family_name", "orcid")])
-  } else {
-    cat("All ORCIDs are valid (or empty).\n")
-  }
+bad_orcid = !is.na(authors$orcid) & !grepl("^\\d{4}-\\d{4}-\\d{4}-\\d{3}[0-9X]$", authors$orcid)
+if (any(bad_orcid)) {
+  warning("Invalid ORCIDs left out: ", paste(authors$family_name[bad_orcid], collapse = ", "))
 }
 
-# Check for missing author names
-if (any(is.na(authors$given_name) | is.na(authors$family_name))) {
-  cat("Some authors are missing given or family names.\n")
-} else {
-  cat("All authors have names.\n")
+# --- 2. Creators
+creators = lapply(seq_len(nrow(authors)), function(i) {
+  row = authors[i, ]
+  affil = unname(na.omit(unlist(row[, grepl("^affiliation_", names(row))])))
+  creator = list(name = paste(row$family_name, row$given_name, sep = ", "))
+  if (length(affil) > 0) creator$affiliation = paste(affil, collapse = "; ")
+  if (!is.na(row$orcid) && !bad_orcid[i]) creator$orcid = row$orcid
+  creator
+})
+
+# --- 3. Funding note (the acknowledgements text wins when the sheet has it)
+funding = paste0(funders$funder_name, " (", funders$grant_title, ", ", funders$grant_number, ")")
+notes = paste0("Funded by ", paste(funding, collapse = "; "), ".")
+if (!is.null(meta$acknowledgements) && !is.na(meta$acknowledgements)) {
+  notes = meta$acknowledgements
 }
 
-cat("Validation complete. You can now proceed to generate the JSON.\n")
+# --- 4. Assemble
+description = gsub(" ", " ", meta$description)
 
-# --- 2. Process metadata
-
-# Helper function to extract value from metadata sheet
-get_meta = function(key) {
-  val = metadata$value[metadata$key == key]
-  if (length(val) == 0) return(NULL)
-  return(as.character(val))
-}
-
-# Build DataCite metadata structure
-datacite = list(
-  titles = list(list(title = get_meta("title"))),
-  publisher = get_meta("publisher"),
-  publicationYear = substr(get_meta("publication_date"), 1, 4),
-  resourceType = list(
-    resourceTypeGeneral = "Book",
-    resourceType = tools::toTitleCase(get_meta("resource_type"))
-  ),
-  descriptions = list(list(description = get_meta("description"), descriptionType = "Abstract")),
-  version = get_meta("version"),
-  language = get_meta("language"),
-  rightsList = list(list(
-    rights = "Creative Commons Attribution 4.0 International",
-    rightsUri = "https://creativecommons.org/licenses/by-sa/4.0/",
-    rightsIdentifier = "cc-by-sa-4.0",
-    rightsIdentifierScheme = "SPDX"
-  )),
-  subjects = lapply(strsplit(get_meta("subjects"), ";\\s*")[[1]], function(s) list(subject = s)),
-  creators = lapply(seq_len(nrow(authors)), function(i) {
-    row = authors[i, ]
-    affils = unname(na.omit(unlist(row[, grepl("^affiliation_", names(row))])))
-    
-    # Base creator
-    creator = list(
-      name = paste(row$family_name, row$given_name, sep = ", "),
-      nameType = "Personal",
-      givenName = row$given_name,
-      familyName = row$family_name,
-      affiliation = as.list(affils)
-    )
-    
-    # Add ORCID only if present and valid
-    if (!is.null(row$orcid) && !is.na(row$orcid) &&
-        grepl("^\\d{4}-\\d{4}-\\d{4}-\\d{4}$", row$orcid)) {
-      creator$nameIdentifiers = list(list(
-        nameIdentifier = paste0("https://orcid.org/", row$orcid),
-        nameIdentifierScheme = "ORCID",
-        schemeUri = "https://orcid.org"
-      ))
-    }
-    
-    return(creator)
-  })
+zenodo = list(
+  title = meta$title,
+  upload_type = "publication",
+  publication_type = meta$resource_type,
+  version = meta$version,
+  description = paste0("<p>", description, "</p>"),
+  creators = creators,
+  license = meta$license,
+  access_right = "open",
+  language = meta$language,
+  keywords = strsplit(meta$subjects, ";\\s*")[[1]],
+  imprint_publisher = meta$publisher,
+  imprint_place = meta$publication_place,
+  notes = notes,
+  communities = lapply(communities$community_id, function(x) list(identifier = x)),
+  related_identifiers = list(
+    list(identifier = meta$url,
+         relation = "isIdenticalTo",
+         scheme = "url",
+         resource_type = "publication-book"),
+    list(identifier = meta$github_repo,
+         relation = "isSupplementedBy",
+         scheme = "url",
+         resource_type = "software")
+  )
 )
 
-# Optional: Add dates
-if (!is.null(dates)) {
-  datacite$dates = lapply(seq_len(nrow(dates)), function(i) {
-    row = dates[i, ]
-    list(date = as.character(row$date), dateType = tools::toTitleCase(row$type))
-  })
-}
-
-# Optional: Add fundingReferences
-if (!is.null(funders)) {
-  datacite$fundingReferences = lapply(seq_len(nrow(funders)), function(i) {
-    row = funders[i, ]
-    list(
-      funderName = row$funder_name,
-      funderIdentifier = row$funder_identifier,
-      awardTitle = row$grant_title,
-      awardNumber = row$grant_number
-    )
-  })
-}
-
-# Write to JSON
-write(toJSON(datacite, pretty = TRUE, auto_unbox = TRUE), ".zenodo.json")
-
-# library("jsonvalidate")
-# 
-# schema = "datacite_4.5_schema.json"
-# json = ".zenodo.json"
-# 
-# v = json_validator(schema, engine = "ajv")
-# v(json, verbose = TRUE)
-
+write(toJSON(zenodo, pretty = TRUE, auto_unbox = TRUE), ".zenodo.json")

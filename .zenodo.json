@@ -1,368 +1,139 @@
 {
-  "titles": [
-    {
-      "title": "Product testing with users in agriculture and food: Decentralized on-farm evaluation, breeding product validation, consumer testing and other applications using the tricot approach"
-    }
-  ],
-  "publisher": "Zenodo",
-  "publicationYear": "2026",
-  "resourceType": {
-    "resourceTypeGeneral": "Book",
-    "resourceType": "Dataset"
-  },
-  "descriptions": [
-    {
-      "description": "This is an online reference on everything dealing with product testing using tricot. The tricot approach (triadic comparison of technology options) is a participatory, decentralized method where participants test three randomly assigned options on their use context. Using citizen science, it integrates participatory insights and site-specific data to guide breeding and agricultural innovation. Scalable and cost-effective, tricot empowers farmers and enhances crop diversity and resilience (in the case of on-farm testing). Read more at https://learn.climmob.net",
-      "descriptionType": "Abstract"
-    }
-  ],
-  "version": "v1.1",
-  "language": "eng",
-  "rightsList": [
-    {
-      "rights": "Creative Commons Attribution 4.0 International",
-      "rightsUri": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "rightsIdentifier": "cc-by-sa-4.0",
-      "rightsIdentifierScheme": "SPDX"
-    }
-  ],
-  "subjects": [
-    {
-      "subject": "agriculture"
-    },
-    {
-      "subject": "digital innovation"
-    },
-    {
-      "subject": "partnerships for the goals"
-    },
-    {
-      "subject": "tricot approach"
-    }
-  ],
+  "title": "Product testing with users in agriculture and food: Decentralized on-farm evaluation, breeding product validation, consumer testing and other applications using the tricot approach",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "version": "5.0.0",
+  "description": "<p>Product testing with users in agriculture and food is an open online book on the tricot approach. tricot (triadic comparison of technology options) is a participatory, decentralized method in which each participant tests three randomly assigned options in their own use context, such as a farm, a kitchen or a market. Many small comparisons, combined with site-specific data, give robust evidence for breeding, variety release and agricultural innovation. The book follows the ten steps of a tricot project, from planning and experimental design to recruitment, distribution, observation, data management, analysis, feedback and evaluation, with case studies, frequently asked questions and resources. It is written for breeders, researchers, extension staff and product development teams in national programmes, CGIAR centres, universities, NGOs and companies. Read it online at https://learn.climmob.net<\/p>",
   "creators": [
     {
       "name": "Chase, Rachel",
-      "nameType": "Personal",
-      "givenName": "Rachel",
-      "familyName": "Chase",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-5859-6455",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-5859-6455"
     },
     {
-      "name": "de Sousa, Kauê",
-      "nameType": "Personal",
-      "givenName": "Kauê",
-      "familyName": "de Sousa",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-7571-7845",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "name": "de Sousa, Kau<U+00EA>",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-7571-7845"
     },
     {
-      "name": "Laporte, Marie-Angélique",
-      "nameType": "Personal",
-      "givenName": "Marie-Angélique",
-      "familyName": "Laporte",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-8461-9745",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "name": "Laporte, Marie-Ang<U+00E9>lique",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-8461-9745"
     },
     {
-      "name": "Acuña, Sofia",
-      "nameType": "Personal",
-      "givenName": "Sofia",
-      "familyName": "Acuña",
-      "affiliation": [
-        "MrBot Software Solutions"
-      ]
+      "name": "Acu<U+00F1>a, Sofia",
+      "affiliation": "MrBot Software Solutions"
     },
     {
       "name": "Angudubo, Stephen",
-      "nameType": "Personal",
-      "givenName": "Stephen",
-      "familyName": "Angudubo",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0009-0002-4699-9094",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Bioversity International",
+      "orcid": "0009-0002-4699-9094"
     },
     {
       "name": "Benavente, Grecia",
-      "nameType": "Personal",
-      "givenName": "Grecia",
-      "familyName": "Benavente",
-      "affiliation": [
-        "Bioversity International"
-      ]
+      "affiliation": "Bioversity International"
     },
     {
       "name": "Cairns, Jill",
-      "nameType": "Personal",
-      "givenName": "Jill",
-      "familyName": "Cairns",
-      "affiliation": [
-        "International Maize and Wheat Improvement Center"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-2735-3485",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "International Maize and Wheat Improvement Center",
+      "orcid": "0000-0002-2735-3485"
     },
     {
       "name": "Clements, Lily",
-      "nameType": "Personal",
-      "givenName": "Lily",
-      "familyName": "Clements",
-      "affiliation": [
-        "IDEMS International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0001-8864-0552",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "IDEMS International",
+      "orcid": "0000-0001-8864-0552"
     },
     {
       "name": "Cremaschi, Almendra",
-      "nameType": "Personal",
-      "givenName": "Almendra",
-      "familyName": "Cremaschi",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0001-8932-5626",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-8932-5626"
     },
     {
       "name": "Dorado-Betancourt, Hugo",
-      "nameType": "Personal",
-      "givenName": "Hugo",
-      "familyName": "Dorado-Betancourt",
-      "affiliation": [
-        "Wageningen University and Research"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-0103-7505",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Wageningen University and Research",
+      "orcid": "0000-0002-0103-7505"
     },
     {
       "name": "Gandhi, Harish",
-      "nameType": "Personal",
-      "givenName": "Harish",
-      "familyName": "Gandhi",
-      "affiliation": [
-        "International Maize and Wheat Improvement Center"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-1304-8877",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "International Maize and Wheat Improvement Center",
+      "orcid": "0000-0002-1304-8877"
     },
     {
-      "name": "Londoño, Juan Manuel",
-      "nameType": "Personal",
-      "givenName": "Juan Manuel",
-      "familyName": "Londoño",
-      "affiliation": [
-        "Bioversity International"
-      ]
+      "name": "Londo<U+00F1>o, Juan Manuel",
+      "affiliation": "Bioversity International"
     },
     {
       "name": "Madriz, Brandon",
-      "nameType": "Personal",
-      "givenName": "Brandon",
-      "familyName": "Madriz",
-      "affiliation": [
-        "MrBot Software Solutions"
-      ]
+      "affiliation": "MrBot Software Solutions"
     },
     {
       "name": "Manrow-Villalobos, Marilyn",
-      "nameType": "Personal",
-      "givenName": "Marilyn",
-      "familyName": "Manrow-Villalobos",
-      "affiliation": [
-        "MrBot Software Solutions"
-      ]
+      "affiliation": "MrBot Software Solutions"
     },
     {
       "name": "Mbugua Gitonga, Agnes",
-      "nameType": "Personal",
-      "givenName": "Agnes",
-      "familyName": "Mbugua Gitonga",
-      "affiliation": [
-        "International Maize and Wheat Improvement Center"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0009-0005-6602-5264",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "International Maize and Wheat Improvement Center",
+      "orcid": "0009-0005-6602-5264"
     },
     {
       "name": "Muller, Anna",
-      "nameType": "Personal",
-      "givenName": "Anna",
-      "familyName": "Muller",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0003-3120-8560",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0003-3120-8560"
     },
     {
       "name": "Steinke, Jonathan",
-      "nameType": "Personal",
-      "givenName": "Jonathan",
-      "familyName": "Steinke",
-      "affiliation": [
-        "Bioversity International"
-      ]
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-5742-702X"
     },
     {
       "name": "Stern, Roger",
-      "nameType": "Personal",
-      "givenName": "Roger",
-      "familyName": "Stern",
-      "affiliation": [
-        "IDEMS International"
-      ]
+      "affiliation": "IDEMS International"
     },
     {
-      "name": "Teeken, Béla",
-      "nameType": "Personal",
-      "givenName": "Béla",
-      "familyName": "Teeken",
-      "affiliation": [
-        "International Institute of Tropical Agriculture"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-3150-1532",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "name": "Teeken, B<U+00E9>la",
+      "affiliation": "International Institute of Tropical Agriculture",
+      "orcid": "0000-0002-3150-1532"
     },
     {
       "name": "van Heerwaarden, Joost",
-      "nameType": "Personal",
-      "givenName": "Joost",
-      "familyName": "van Heerwaarden",
-      "affiliation": [
-        "Wageningen University and Research"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-4959-3914",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Wageningen University and Research",
+      "orcid": "0000-0002-4959-3914"
     },
     {
       "name": "Zaman-Allah, Mainassara",
-      "nameType": "Personal",
-      "givenName": "Mainassara",
-      "familyName": "Zaman-Allah",
-      "affiliation": [
-        "International Maize and Wheat Improvement Center"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0002-8120-5125",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "International Maize and Wheat Improvement Center",
+      "orcid": "0000-0002-8120-5125"
     },
     {
       "name": "van Etten, Jacob",
-      "nameType": "Personal",
-      "givenName": "Jacob",
-      "familyName": "van Etten",
-      "affiliation": [
-        "Bioversity International"
-      ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/0000-0001-7554-2558",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-7554-2558"
     }
   ],
-  "fundingReferences": [
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["tricot", "citizen science", "on-farm testing", "participatory research", "plant breeding", "product testing", "agriculture", "digital innovation", "partnerships for the goals"],
+  "imprint_publisher": "Bioversity International",
+  "imprint_place": "Montpellier, France",
+  "notes": "This publication was produced as part of the 1000FARMS project (INV-031561) funded by the Gates Foundation, and supported by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project (CONT-1522 and CONT-1536).",
+  "communities": [
     {
-      "funderName": "Gates Foundation",
-      "funderIdentifier": "https://ror.org/0456r8d26",
-      "awardTitle": "1000FARMS",
-      "awardNumber": "INV-031561"
+      "identifier": "cropontologycop"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://learn.climmob.net",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "publication-book"
     },
     {
-      "funderName": "Gates Foundation",
-      "funderIdentifier": "https://ror.org/0456r8d26",
-      "awardTitle": "AVISA",
-      "awardNumber": "INV-009649"
-    },
-    {
-      "funderName": "Norwegian Agency for Development Cooperation",
-      "funderIdentifier": "https://ror.org/04zbn7k04",
-      "awardTitle": "Biodiversity for Opportunities, Livelihoods and Development (BOLD WP7)",
-      "awardNumber": "CONT-1522"
+      "identifier": "https://github.com/AgrDataSci/documentation",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
     }
   ]
 }

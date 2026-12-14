@@ -1,0 +1,209 @@
+cff-version: 1.2.0
+message: "If you use this book, please cite it as below. The DOI always resolves to the latest version. To cite one version exactly, use its own DOI on Zenodo."
+title: "Product testing with users in agriculture and food: Decentralized on-farm evaluation, breeding product validation, consumer testing and other applications using the tricot approach"
+abstract: >-
+  Product testing with users in agriculture and food is an open online book
+  on the tricot approach. tricot (triadic comparison of technology options)
+  is a participatory, decentralized method in which each participant tests
+  three randomly assigned options in their own use context, such as a farm, a
+  kitchen or a market. Many small comparisons, combined with site-specific
+  data, give robust evidence for breeding, variety release and agricultural
+  innovation. The book follows the ten steps of a tricot project, from
+  planning and experimental design to recruitment, distribution, observation,
+  data management, analysis, feedback and evaluation, with case studies,
+  frequently asked questions and resources. It is written for breeders,
+  researchers, extension staff and product development teams in national
+  programmes, CGIAR centres, universities, NGOs and companies. Read it online
+  at https://learn.climmob.net
+authors:
+  - family-names: "Chase"
+    given-names: "Rachel"
+    orcid: https://orcid.org/0000-0002-5859-6455
+    affiliation: "Bioversity International"
+  - family-names: "de Sousa"
+    given-names: "Kauê"
+    orcid: https://orcid.org/0000-0002-7571-7845
+    affiliation: "Bioversity International"
+  - family-names: "Laporte"
+    given-names: "Marie-Angélique"
+    orcid: https://orcid.org/0000-0002-8461-9745
+    affiliation: "Bioversity International"
+  - family-names: "Acuña"
+    given-names: "Sofia"
+    affiliation: "MrBot Software Solutions"
+  - family-names: "Angudubo"
+    given-names: "Stephen"
+    orcid: https://orcid.org/0009-0002-4699-9094
+    affiliation: "Bioversity International"
+  - family-names: "Benavente"
+    given-names: "Grecia"
+    affiliation: "Bioversity International"
+  - family-names: "Cairns"
+    given-names: "Jill"
+    orcid: https://orcid.org/0000-0002-2735-3485
+    affiliation: "International Maize and Wheat Improvement Center"
+  - family-names: "Clements"
+    given-names: "Lily"
+    orcid: https://orcid.org/0000-0001-8864-0552
+    affiliation: "IDEMS International"
+  - family-names: "Cremaschi"
+    given-names: "Almendra"
+    orcid: https://orcid.org/0000-0001-8932-5626
+    affiliation: "Bioversity International"
+  - family-names: "Dorado-Betancourt"
+    given-names: "Hugo"
+    orcid: https://orcid.org/0000-0002-0103-7505
+    affiliation: "Wageningen University and Research"
+  - family-names: "Gandhi"
+    given-names: "Harish"
+    orcid: https://orcid.org/0000-0002-1304-8877
+    affiliation: "International Maize and Wheat Improvement Center"
+  - family-names: "Londoño"
+    given-names: "Juan Manuel"
+    affiliation: "Bioversity International"
+  - family-names: "Madriz"
+    given-names: "Brandon"
+    affiliation: "MrBot Software Solutions"
+  - family-names: "Manrow-Villalobos"
+    given-names: "Marilyn"
+    affiliation: "MrBot Software Solutions"
+  - family-names: "Mbugua Gitonga"
+    given-names: "Agnes"
+    orcid: https://orcid.org/0009-0005-6602-5264
+    affiliation: "International Maize and Wheat Improvement Center"
+  - family-names: "Muller"
+    given-names: "Anna"
+    orcid: https://orcid.org/0000-0003-3120-8560
+    affiliation: "Bioversity International"
+  - family-names: "Steinke"
+    given-names: "Jonathan"
+    orcid: https://orcid.org/0000-0001-5742-702X
+    affiliation: "Bioversity International"
+  - family-names: "Stern"
+    given-names: "Roger"
+    affiliation: "IDEMS International"
+  - family-names: "Teeken"
+    given-names: "Béla"
+    orcid: https://orcid.org/0000-0002-3150-1532
+    affiliation: "International Institute of Tropical Agriculture"
+  - family-names: "van Heerwaarden"
+    given-names: "Joost"
+    orcid: https://orcid.org/0000-0002-4959-3914
+    affiliation: "Wageningen University and Research"
+  - family-names: "Zaman-Allah"
+    given-names: "Mainassara"
+    orcid: https://orcid.org/0000-0002-8120-5125
+    affiliation: "International Maize and Wheat Improvement Center"
+  - family-names: "van Etten"
+    given-names: "Jacob"
+    orcid: https://orcid.org/0000-0001-7554-2558
+    affiliation: "Bioversity International"
+version: "5.0.0"
+doi: 10.5281/zenodo.20042955
+date-released: 2026-12-14
+url: "https://learn.climmob.net"
+repository-code: "https://github.com/AgrDataSci/documentation"
+license: CC-BY-4.0
+keywords:
+  - "tricot"
+  - "citizen science"
+  - "on-farm testing"
+  - "participatory research"
+  - "plant breeding"
+  - "product testing"
+  - "agriculture"
+  - "digital innovation"
+  - "partnerships for the goals"
+preferred-citation:
+  type: book
+  title: "Product testing with users in agriculture and food: Decentralized on-farm evaluation, breeding product validation, consumer testing and other applications using the tricot approach"
+  authors:
+    - family-names: "Chase"
+      given-names: "Rachel"
+      orcid: https://orcid.org/0000-0002-5859-6455
+      affiliation: "Bioversity International"
+    - family-names: "de Sousa"
+      given-names: "Kauê"
+      orcid: https://orcid.org/0000-0002-7571-7845
+      affiliation: "Bioversity International"
+    - family-names: "Laporte"
+      given-names: "Marie-Angélique"
+      orcid: https://orcid.org/0000-0002-8461-9745
+      affiliation: "Bioversity International"
+    - family-names: "Acuña"
+      given-names: "Sofia"
+      affiliation: "MrBot Software Solutions"
+    - family-names: "Angudubo"
+      given-names: "Stephen"
+      orcid: https://orcid.org/0009-0002-4699-9094
+      affiliation: "Bioversity International"
+    - family-names: "Benavente"
+      given-names: "Grecia"
+      affiliation: "Bioversity International"
+    - family-names: "Cairns"
+      given-names: "Jill"
+      orcid: https://orcid.org/0000-0002-2735-3485
+      affiliation: "International Maize and Wheat Improvement Center"
+    - family-names: "Clements"
+      given-names: "Lily"
+      orcid: https://orcid.org/0000-0001-8864-0552
+      affiliation: "IDEMS International"
+    - family-names: "Cremaschi"
+      given-names: "Almendra"
+      orcid: https://orcid.org/0000-0001-8932-5626
+      affiliation: "Bioversity International"
+    - family-names: "Dorado-Betancourt"
+      given-names: "Hugo"
+      orcid: https://orcid.org/0000-0002-0103-7505
+      affiliation: "Wageningen University and Research"
+    - family-names: "Gandhi"
+      given-names: "Harish"
+      orcid: https://orcid.org/0000-0002-1304-8877
+      affiliation: "International Maize and Wheat Improvement Center"
+    - family-names: "Londoño"
+      given-names: "Juan Manuel"
+      affiliation: "Bioversity International"
+    - family-names: "Madriz"
+      given-names: "Brandon"
+      affiliation: "MrBot Software Solutions"
+    - family-names: "Manrow-Villalobos"
+      given-names: "Marilyn"
+      affiliation: "MrBot Software Solutions"
+    - family-names: "Mbugua Gitonga"
+      given-names: "Agnes"
+      orcid: https://orcid.org/0009-0005-6602-5264
+      affiliation: "International Maize and Wheat Improvement Center"
+    - family-names: "Muller"
+      given-names: "Anna"
+      orcid: https://orcid.org/0000-0003-3120-8560
+      affiliation: "Bioversity International"
+    - family-names: "Steinke"
+      given-names: "Jonathan"
+      orcid: https://orcid.org/0000-0001-5742-702X
+      affiliation: "Bioversity International"
+    - family-names: "Stern"
+      given-names: "Roger"
+      affiliation: "IDEMS International"
+    - family-names: "Teeken"
+      given-names: "Béla"
+      orcid: https://orcid.org/0000-0002-3150-1532
+      affiliation: "International Institute of Tropical Agriculture"
+    - family-names: "van Heerwaarden"
+      given-names: "Joost"
+      orcid: https://orcid.org/0000-0002-4959-3914
+      affiliation: "Wageningen University and Research"
+    - family-names: "Zaman-Allah"
+      given-names: "Mainassara"
+      orcid: https://orcid.org/0000-0002-8120-5125
+      affiliation: "International Maize and Wheat Improvement Center"
+    - family-names: "van Etten"
+      given-names: "Jacob"
+      orcid: https://orcid.org/0000-0001-7554-2558
+      affiliation: "Bioversity International"
+  doi: 10.5281/zenodo.20042955
+  url: "https://learn.climmob.net"
+  year: 2026
+  publisher:
+    name: "Bioversity International"
+    city: "Montpellier"
+  license: CC-BY-4.0

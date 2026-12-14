@@ -8,7 +8,6 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import 'dotenv/config';
 import rehypeCitation from 'rehype-citation';
 import remarkGfm from 'remark-gfm';
-import remarkIgnoreCitationsInCode from './remark-ignore-citations-in-code.mjs';
 
 
 
@@ -19,7 +18,7 @@ const config = {
   favicon: 'img/1000FARMS-wide.png',
 
   // Set the production url of your site here
-  url: 'https://AgrDataSci.github.io',
+  url: 'https://learn.climmob.net',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -54,7 +53,7 @@ const config = {
           versions: {
             current: { label: 'current', path: '' },
           },
-          remarkPlugins: [remarkIgnoreCitationsInCode, remarkGfm],
+          remarkPlugins: [remarkGfm],
           rehypePlugins: [
             [
               rehypeCitation,
@@ -100,7 +99,7 @@ const config = {
           {
             type: 'html',
             position: 'left',
-            value: '<span class="navbar-subtitle">Tricot Learning Guide</span>',
+            value: '<span class="navbar-subtitle">tricot learning guide</span>',
           },
           { href: 'https://github.com/AgrDataSci/documentation', label: 'GitHub', position: 'right' },
           //{ type: 'localeDropdown', position: 'left' },
@@ -114,7 +113,9 @@ const config = {
           {
             title: 'Docs',
             items: [
-              { label: 'Tutorial', to: '/' },
+              { label: 'Read the book', to: '/' },
+              { label: 'Download the PDF', href: 'https://learn.climmob.net/pdf/tricot-documentation-book.pdf' },
+              { label: 'How to cite', to: '/license#how-to-cite' },
               { label: 'License', to: '/license' },
             ],
           },
@@ -132,8 +133,8 @@ const config = {
           },
         ],
         copyright:
-          `Copyright © ${new Date().getFullYear()} 1000FARMS. ` +
-          `Content licensed under <a href="/documentation/license">CC BY-SA</a>. Built with Docusaurus.`,
+          `Copyright © ${new Date().getFullYear()} International Plant Genetic Resources Institute (IPGRI). ` +
+          `Content licensed under <a href="/license">CC BY 4.0</a>. Built with Docusaurus.`,
       },
 
       prism: {
